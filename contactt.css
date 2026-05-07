@@ -1,0 +1,116 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#f5f5f5;
+}
+
+/* CONTACT SECTION */
+.contact{
+  width:100%;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:60px 10%;
+}
+
+.contact-container{
+  width:100%;
+  background:#fff;
+  display:flex;
+  justify-content:space-between;
+  gap:50px;
+  padding:50px;
+  border-radius:20px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+  flex-wrap:wrap;
+}
+
+/* LEFT SIDE */
+.contact-info{
+  flex:1;
+}
+
+.contact-info h1{
+  font-size:45px;
+  color:#333;
+  margin-bottom:20px;
+}
+
+.contact-info p{
+  color:#666;
+  line-height:1.8;
+  margin-bottom:30px;
+}
+
+.info-box{
+  margin-bottom:25px;
+}
+
+.info-box h3{
+  color:#7d2cff;
+  margin-bottom:5px;
+}
+
+.info-box p{
+  color:#555;
+}
+
+/* RIGHT SIDE */
+.contact-form{
+  flex:1;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+input,
+textarea{
+  width:100%;
+  padding:15px;
+  border:1px solid #ccc;
+  border-radius:10px;
+  outline:none;
+  font-size:16px;
+}
+
+textarea{
+  resize:none;
+}
+
+button{
+  background:#7d2cff;
+  color:#fff;
+  border:none;
+  padding:15px;
+  border-radius:10px;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#5d14d1;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+  .contact-container{
+    flex-direction:column;
+    padding:30px;
+  }
+
+  .contact-info h1{
+    font-size:38px;
+  }
+
+}
